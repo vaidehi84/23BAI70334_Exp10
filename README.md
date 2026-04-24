@@ -1,6 +1,6 @@
 # Experiment 10 — CRUD Operations using Node.js + Express.js + MongoDB
 
-> **Lab Assignment | Web Development**  
+> **Lab Assignment   
 > Performing Create, Read, Update, Delete (CRUD) operations on a MongoDB database using a Node.js and Express.js REST API backend.
 
 ---
@@ -242,4 +242,4 @@ Response:
 ## 👩‍💻 Author
 
 **Vaidehi Sharma**  
-Experiment 10 | Web Development Lab
+ 
